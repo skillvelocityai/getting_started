@@ -21,23 +21,35 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Update README repository list
+      - name: Update and push README repository list
         env:
           # Use an optional PAT secret for private repos or higher rate limits;
           # otherwise fall back to the workflow's built-in token.
           GITHUB_TOKEN: ${{ secrets.HOMEWORK_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/update_homework_list.py
-
-      - name: Commit and push changes
         run: |
-          if git diff --quiet -- README.md; then
-            echo "README.md is already up to date."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "docs: update python-homework repository list
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin "$GITHUB_REF"
+            git reset --hard FETCH_HEAD
+            python3 .github/scripts/update_homework_list.py
+            if git diff --quiet -- README.md; then
+              echo "README.md is already up to date."
+              exit 0
+            fi
+            git add README.md
+            git commit -m "docs: update python-homework repository list
 
           Co-Authored-By: Warp <agent@warp.dev>"
-          git push
+            if git push origin "HEAD:$GITHUB_REF"; then
+              exit 0
+            fi
+            git fetch --no-tags origin "$GITHUB_REF"
+            if [ "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD^)" ]; then
+              echo "Push failed without a concurrent branch update."
+              exit 1
+            fi
+            echo "Branch advanced during update; retrying ($attempt/3)."
+          done
+          echo "Could not update README.md after 3 attempts."
+          exit 1
