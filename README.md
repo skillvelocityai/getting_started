@@ -225,6 +225,7 @@ This list is **generated automatically** by the workflow in `.github/workflows/u
 
 <!-- PYTHON-HOMEWORK-REPOS:START -->
 - [if_booleans](https://github.com/skillvelocityai/if_booleans)
+- [loops_and_iterations](https://github.com/skillvelocityai/loops_and_iterations)
 - [print_input](https://github.com/skillvelocityai/print_input) — skillvelocityai python homework
 - [variables_and_literals](https://github.com/skillvelocityai/variables_and_literals) — skillvelocityai python homework
 <!-- PYTHON-HOMEWORK-REPOS:END -->
