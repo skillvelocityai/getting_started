@@ -228,6 +228,7 @@ This list is **generated automatically** by the workflow in `.github/workflows/u
 - [classes_and_objects_basics](https://github.com/skillvelocityai/classes_and_objects_basics)
 - [classes_and_objects_intermediate](https://github.com/skillvelocityai/classes_and_objects_intermediate)
 - [dictionaries_basics](https://github.com/skillvelocityai/dictionaries_basics)
+- [dictionaries_intermediate](https://github.com/skillvelocityai/dictionaries_intermediate)
 - [functions_and_scope_advanced](https://github.com/skillvelocityai/functions_and_scope_advanced)
 - [functions_and_scope_basics](https://github.com/skillvelocityai/functions_and_scope_basics)
 - [functions_and_scope_intermediate](https://github.com/skillvelocityai/functions_and_scope_intermediate)
