@@ -224,5 +224,5 @@ Every repository in the `skillvelocityai` GitHub organization tagged with the `p
 This list is **generated automatically** by the workflow in `.github/workflows/update-homework-list.yml`. It runs whenever changes are pushed to `main` (and once a day), searches GitHub for repositories with the `python-homework` topic, and updates the section between the markers below. To add a repository to this list, add the `python-homework` topic to it on GitHub (repository page → **About** gear → **Topics**).
 
 <!-- PYTHON-HOMEWORK-REPOS:START -->
-_No repositories with the `python-homework` topic were found yet. Add the topic to a repository and this list will update automatically._
+- [print_input](https://github.com/skillvelocityai/print_input) — skillvelocityai python homework
 <!-- PYTHON-HOMEWORK-REPOS:END -->
