@@ -27,6 +27,29 @@ README_PATH = Path(__file__).resolve().parents[2] / "README.md"
 START_MARKER = "<!-- PYTHON-HOMEWORK-REPOS:START -->"
 END_MARKER = "<!-- PYTHON-HOMEWORK-REPOS:END -->"
 
+# Curriculum order for known repositories. Repositories not listed here are
+# appended alphabetically after the configured ones. Add new assignment names
+# to this list to place them in the sequence.
+CURRICULUM_ORDER = [
+    "variables_and_literals",
+    "print_input",
+    "if_booleans",
+    "lists",
+    "tuples",
+    "loops_and_iterations",
+    "indexing",
+    "dictionaries_basics",
+    "dictionaries_intermediate",
+    "dictionaries_advanced",
+    "functions_and_scope_basics",
+    "functions_and_scope_intermediate",
+    "functions_and_scope_advanced",
+    "classes_and_objects_basics",
+    "classes_and_objects_intermediate",
+    "classes_and_objects_advanced",
+]
+ORDER_INDEX = {name: index for index, name in enumerate(CURRICULUM_ORDER)}
+
 
 def github_get(url: str) -> dict:
     headers = {
@@ -39,6 +62,11 @@ def github_get(url: str) -> dict:
     request = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
+
+
+def curriculum_sort_key(repo: dict) -> tuple[int, str]:
+    name = repo.get("name") or repo["full_name"].split("/")[-1]
+    return (ORDER_INDEX.get(name, len(CURRICULUM_ORDER)), name.lower())
 
 
 def fetch_repos() -> list[dict]:
@@ -62,7 +90,7 @@ def fetch_repos() -> list[dict]:
         if not items or len(repos) >= total:
             break
         page += 1
-    return sorted(repos.values(), key=lambda repo: repo["full_name"].lower())
+    return sorted(repos.values(), key=curriculum_sort_key)
 
 
 def render(repos: list[dict]) -> str:
@@ -73,11 +101,11 @@ def render(repos: list[dict]) -> str:
         )
 
     lines = []
-    for repo in repos:
+    for index, repo in enumerate(repos, start=1):
         name = repo.get("name") or repo["full_name"]
         url = repo.get("html_url") or f"https://github.com/{repo['full_name']}"
         description = (repo.get("description") or "").strip()
-        line = f"- [{name}]({url})"
+        line = f"{index}. [{name}]({url})"
         if description:
             line += f" — {description}"
         lines.append(line)
