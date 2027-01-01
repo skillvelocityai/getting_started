@@ -1,0 +1,43 @@
+name: Update python-homework repository list
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-homework-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update README repository list
+        env:
+          # Use an optional PAT secret for private repos or higher rate limits;
+          # otherwise fall back to the workflow's built-in token.
+          GITHUB_TOKEN: ${{ secrets.HOMEWORK_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_homework_list.py
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: update python-homework repository list
+
+          Co-Authored-By: Warp <agent@warp.dev>"
+          git push
