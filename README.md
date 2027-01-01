@@ -224,20 +224,20 @@ Every repository in the `skillvelocityai` GitHub organization tagged with the `p
 This list is **generated automatically** by the workflow in `.github/workflows/update-homework-list.yml`. It runs whenever changes are pushed to `main` (and once a day), searches GitHub for repositories with the `python-homework` topic, and updates the section between the markers below. To add a repository to this list, add the `python-homework` topic to it on GitHub (repository page → **About** gear → **Topics**).
 
 <!-- PYTHON-HOMEWORK-REPOS:START -->
-- [classes_and_objects_advanced](https://github.com/skillvelocityai/classes_and_objects_advanced)
-- [classes_and_objects_basics](https://github.com/skillvelocityai/classes_and_objects_basics)
-- [classes_and_objects_intermediate](https://github.com/skillvelocityai/classes_and_objects_intermediate)
-- [dictionaries_advanced](https://github.com/skillvelocityai/dictionaries_advanced)
-- [dictionaries_basics](https://github.com/skillvelocityai/dictionaries_basics)
-- [dictionaries_intermediate](https://github.com/skillvelocityai/dictionaries_intermediate)
-- [functions_and_scope_advanced](https://github.com/skillvelocityai/functions_and_scope_advanced)
-- [functions_and_scope_basics](https://github.com/skillvelocityai/functions_and_scope_basics)
-- [functions_and_scope_intermediate](https://github.com/skillvelocityai/functions_and_scope_intermediate)
-- [if_booleans](https://github.com/skillvelocityai/if_booleans)
-- [indexing](https://github.com/skillvelocityai/indexing)
-- [lists](https://github.com/skillvelocityai/lists)
-- [loops_and_iterations](https://github.com/skillvelocityai/loops_and_iterations)
-- [print_input](https://github.com/skillvelocityai/print_input) — skillvelocityai python homework
-- [tuples](https://github.com/skillvelocityai/tuples)
-- [variables_and_literals](https://github.com/skillvelocityai/variables_and_literals) — skillvelocityai python homework
+1. [variables_and_literals](https://github.com/skillvelocityai/variables_and_literals) — skillvelocityai python homework
+2. [print_input](https://github.com/skillvelocityai/print_input) — skillvelocityai python homework
+3. [if_booleans](https://github.com/skillvelocityai/if_booleans)
+4. [lists](https://github.com/skillvelocityai/lists)
+5. [tuples](https://github.com/skillvelocityai/tuples)
+6. [loops_and_iterations](https://github.com/skillvelocityai/loops_and_iterations)
+7. [indexing](https://github.com/skillvelocityai/indexing)
+8. [dictionaries_basics](https://github.com/skillvelocityai/dictionaries_basics)
+9. [dictionaries_intermediate](https://github.com/skillvelocityai/dictionaries_intermediate)
+10. [dictionaries_advanced](https://github.com/skillvelocityai/dictionaries_advanced)
+11. [functions_and_scope_basics](https://github.com/skillvelocityai/functions_and_scope_basics)
+12. [functions_and_scope_intermediate](https://github.com/skillvelocityai/functions_and_scope_intermediate)
+13. [functions_and_scope_advanced](https://github.com/skillvelocityai/functions_and_scope_advanced)
+14. [classes_and_objects_basics](https://github.com/skillvelocityai/classes_and_objects_basics)
+15. [classes_and_objects_intermediate](https://github.com/skillvelocityai/classes_and_objects_intermediate)
+16. [classes_and_objects_advanced](https://github.com/skillvelocityai/classes_and_objects_advanced)
 <!-- PYTHON-HOMEWORK-REPOS:END -->
