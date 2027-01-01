@@ -231,6 +231,7 @@ This list is **generated automatically** by the workflow in `.github/workflows/u
 - [functions_and_scope_basics](https://github.com/skillvelocityai/functions_and_scope_basics)
 - [functions_and_scope_intermediate](https://github.com/skillvelocityai/functions_and_scope_intermediate)
 - [if_booleans](https://github.com/skillvelocityai/if_booleans)
+- [indexing](https://github.com/skillvelocityai/indexing)
 - [lists](https://github.com/skillvelocityai/lists)
 - [loops_and_iterations](https://github.com/skillvelocityai/loops_and_iterations)
 - [print_input](https://github.com/skillvelocityai/print_input) — skillvelocityai python homework
