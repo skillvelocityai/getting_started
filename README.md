@@ -225,4 +225,5 @@ This list is **generated automatically** by the workflow in `.github/workflows/u
 
 <!-- PYTHON-HOMEWORK-REPOS:START -->
 - [print_input](https://github.com/skillvelocityai/print_input) — skillvelocityai python homework
+- [variables_and_literals](https://github.com/skillvelocityai/variables_and_literals) — skillvelocityai python homework
 <!-- PYTHON-HOMEWORK-REPOS:END -->
