@@ -2,6 +2,9 @@
 
 This guide walks you through installing the tools you need, getting your own copy of an assignment, and running it with [uv](https://docs.astral.sh/uv/).
 
+- [Course Syllabus](SYLLABUS.md) — full module sequence, units, and learning outcomes
+- [Practice Guide](PRACTICE_GUIDE.md) — how to practice and build fluency alongside the assignments
+
 ## 1. Install uv
 
 `uv` is the Python package and project manager used by these assignments. It installs Python itself, creates virtual environments, installs dependencies, and runs your code.
